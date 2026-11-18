@@ -1,24 +1,24 @@
 :root{
-    --main-color-blue:#1800AD;
-    --main-color-light-blue:#38b6ff;
-    --main-color-white:white;
-    --hover-color-blue:#0025cc;
+    --main-color-blue:#1800AD!important;
+    --main-color-light-blue:#38b6ff!important;
+    --main-color-white:white!important;
+    --hover-color-blue:#0025cc!important;
 }
 
 h1{
-    font-size: 70px;
+    font-size: 70px!important;
 }
 
 h2{
-    font-size: 50px;
+    font-size: 50px!important;
 }
 
 h3{
-    font-size: 30px;
+    font-size: 30px!important;
 }
 
 h1, h2, h3{
-    color:var(--main-color-blue);
+    color:var(--main-color-blue)!important;
 }
 
 .logo-image {
@@ -32,7 +32,7 @@ h1, h2, h3{
 }
 
 body{
-    font-family: Questrial;
+    font-family: Questrial!important;
 }
 
 .container-item{
@@ -105,18 +105,18 @@ figcaption{
     background-color: var(--main-color-blue);
 }
 
-.reason{
-    width: 100%; 
-    border-spacing: 100px 0;
+.footer{
+    max-width: 100%!important;
 }
 
-.reason td{
+.reason {
     background-color: var(--main-color-blue);
     color:white;
-    padding: 10px;
+    align-content: center;
     font-weight: bold;
     text-transform: uppercase;
     font-size: 20px;
+    padding: 15px;
 }
 
 .action{
@@ -191,7 +191,8 @@ input.submit:hover{
 }
 
 fieldset{
-    border: 1px solid #a4d4ff;
+    border: 1px solid #a4d4ff!important;
+    padding: 10px!important;
 }
 
 nav{
