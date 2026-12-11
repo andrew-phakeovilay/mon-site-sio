@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<link rel="stylesheet" href="style.css">
+		<link rel="stylesheet" href="bootstrap/css/bootstrap.css">
+		<title>E-Pitchounes - Nos Actions</title>
+		<style>
+			.div-center{
+				text-align:center;
+			}
+			.presentation{
+ 			   text-decoration: underline;
+			}
+		</style>
+		<script language="javascript">
+			function validerQuestion(){
+				value = document.getElementById("question").value.trim().toLowerCase();
+				if(value == ""){
+					alert("Veuillez entrer une réponse.");
+				}
+				else if(value == "processeur"){
+					alert("Bonne réponse !");
+				}else{
+					alert("Votre réponse " + value + " n'est pas la bonne réponse.");
+				}
+				
+			}
+
+			function alternerImage(nom){
+				if(document.getElementById(nom).src.includes("mystere.png")){
+					document.getElementById(nom).src = "./images/" + nom + ".png";
+				}
+				else{
+					document.getElementById(nom).src = "./images/mystere.png";
+				}
+			}
+		</script>
+	</head>
+	<body>
+		<div class="div-center" style="background-color: var(--main-color-blue);">
+			<img class="logo-image" src="images/logo-bleu.png" alt="Logo E-Pitchounes" />
+		</div>
+
+		<nav>
+			<ul class="nav">
+				<li class="nav-item col-lg col-sm-12"><a class="nav-link text-center" href="index.html"><span>ACCUEIL</span></a></li>
+				<li class="nav-item col-lg col-sm-12"><a class="nav-link text-center" href="actions.html"><span>ACTIONS</span></a></li>
+				<li class="nav-item col-lg col-sm-12"><a class="nav-link text-center" href="form.html"><span>FORMULAIRE</span></a></li>
+				<li class="nav-item col-lg col-sm-12"><a class="nav-link active disabled text-center" href="interaction.html"><span>INTERACTION</span></a></li>
+			</ul>
+		</nav>
+
+		<h1 style="text-align:center">INTERAGIT AVEC LE SITE</h1>
+
+		<div class="container d-flex justify-content-center gap-1 mt-3 mb-3">
+			<input type="text" id="question" class="w-25 form-control" placeholder="Quel est le « Cerveau » de l'ordinateur">
+			<button type="button" class="btn btn-success" onClick="validerQuestion()">Valider</button>
+		</div>
+
+		<h2 class="div-center">TESTE LES IMAGES MYSTÈRES</h1>
+		<div class="container">
+			<div class="row">
+				<div class="col div-center">
+					<img class="w-50 rounded" id="ecran" onClick="alternerImage('ecran')" src="images/mystere.png" alt="Ecran">
+					<div class="caption fs-5 mt-2">Clique sur l'image</div>
+				</div>
+				<div class="col div-center thumbnail">
+					<img class="w-50 rounded" id="clavier" onMouseOver="alternerImage('clavier')"  onMouseLeave="alternerImage('clavier')" src="images/mystere.png" alt="Clavier">
+					<div class="caption fs-5 mt-2">Survole la souris sur l'image</div>
+				</div>
+				
+				<div class="col div-center">	
+					<img class="w-50 rounded" id="souris" onMouseUp="alternerImage('souris')" onMousedown="alternerImage('souris')" src="images/mystere.png" alt="Souris">
+					<div class="caption fs-5 mt-2	">Maintien le clic gauche sur l'image</div>
+				</div>
+			</div>
+		</div>
+
+	</body>
+</html>
